@@ -1,0 +1,5 @@
+{
+  "name": "ColoreaMágico - Creador de Libros",
+  "description": "Genera libros para colorear personalizados para niños utilizando IA. Crea 5 páginas únicas basadas en un tema y descarga un PDF listo para imprimir.",
+  "requestFramePermissions": []
+}
